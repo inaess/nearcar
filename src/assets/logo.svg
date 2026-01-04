@@ -1,0 +1,8 @@
+<!-- Simple SVG logo placeholder for Nearcar -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" fill="none">
+  <rect width="160" height="40" rx="8" fill="#ffffff"/>
+  <g transform="translate(8,6)">
+    <circle cx="14" cy="14" r="14" fill="#735af3"/>
+    <text x="40" y="20" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#0f172a">nearcar</text>
+  </g>
+</svg>
