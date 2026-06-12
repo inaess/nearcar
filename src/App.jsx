@@ -12,6 +12,7 @@ import {
   Dashbord,
   Signup,
   Login,
+  ProposerTrajet,
 } from "./components";
 import "./App.css";
 
@@ -39,6 +40,7 @@ function App() {
       <Route path="/signup" element={<Signup />} />
       <Route path="/login" element={<Login />} />
       <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="/proposer-trajet" element={<ProposerTrajet />} />
     </Routes>
   );
 }

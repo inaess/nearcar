@@ -16,3 +16,4 @@ export { default as Reservation } from "./Reservation";
 export { default as Factures } from "./Factures";
 export { default as Tableaudebord } from "./Tableaudebord";
 export { default as Covoitures } from "./Covoitures";
+export { default as ProposerTrajet } from "./ProposerTrajet";
